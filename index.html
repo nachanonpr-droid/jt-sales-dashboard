@@ -50,7 +50,7 @@ $('searchform').onsubmit=e=>{e.preventDefault();const id=$('idsearch').value.tri
 $('reset').onclick=()=>{searchID='';$('product').value='';$('idsearch').value='';$('month').value='';$('metric').value='gmv';tableSort={key:'gmv',direction:'desc'};$('notice').textContent='';render()};
 function resize(){const scale=Math.min(innerWidth/1600,innerHeight/900);document.querySelector('.dashboard').style.transform='translateX(-50%) scale('+scale+')'}onresize=resize;resize();
 // ใส่ Web App URL ที่ลงท้ายด้วย /exec หลัง Deploy Code.gs เวอร์ชัน JSONP
-const SALES_API_URL = 'https://script.google.com/macros/s/AKfycbwZ7yQnLlF66tFjKRqE3w1uQVv-LmZDm1sMpGsloy2niroaMChAJDl269PhcIL7Jonu6Q/exec';
+const SALES_API_URL = 'PASTE_YOUR_APPS_SCRIPT_EXEC_URL_HERE';
 function receiveSalesData(rows){
     DATA=(rows||[]).map(r=>({month:String(r.month||'').trim(),sku:String(r.skuId||''),id:String(r.productId||''),system:String(r.systemName||''),gmv:Number(r.gmv)||0,orders:Number(r.orders)||0,units:Number(r.units)||0,name:String(r.productName||'-'),variant:String(r.variant||'-')})).filter(r=>/^\d{1,2}\/\d{4}$/.test(r.month));
     if(!DATA.length){$('status').textContent='ไม่พบข้อมูลใน Sales_Data';return}
