@@ -2,7 +2,62 @@
 <style>
 *{box-sizing:border-box}body{margin:0;background:#e9ebee;color:#102c50;font:14px 'Segoe UI',Tahoma,sans-serif}button,input,select{font:inherit;color:inherit}button,select{cursor:pointer}button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid #49789d;outline-offset:3px}.dashboard{width:1600px;height:900px;background:white;padding:30px 56px;transform-origin:top left;position:absolute;left:50%;top:0}header{display:flex;justify-content:space-between;font-size:10px;letter-spacing:1.5px}h1{font-weight:300;letter-spacing:3px;font-size:27px;margin:26px 0 5px;text-align:center}.subtitle{text-align:center;font-size:11px;letter-spacing:1.5px;margin-bottom:26px}.filters{display:grid;grid-template-columns:1.45fr 2fr 1.5fr auto;gap:18px;padding:17px;background:#f4f4f4;border-radius:5px}.label{font-size:10px;letter-spacing:1.2px;display:block;margin-bottom:7px}select,input{height:38px;border:1px solid #aeb6c1;background:white;border-radius:3px;padding:0 10px;width:100%}.search{display:flex;gap:6px}button{border:1px solid #8592a4;border-radius:3px;background:white;padding:8px 13px}button.primary{background:#102c50;color:white}#reset{align-self:end;height:38px}.context{display:flex;justify-content:space-between;align-items:center;margin:16px 0 12px;height:35px;gap:20px}#scope{max-width:1100px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:14px}#status{font-size:11px;color:#64748b}.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}.card{border:1px solid #a8afb8;border-radius:5px;padding:16px 18px}.value{font-size:29px;font-weight:400;margin:5px 0 9px}.change{font-size:12px;border-top:1px solid #b9c0ca;padding-top:10px}.muted{color:#68788c}.up{color:#246a5b}.down{color:#9b4a4a}.middle{display:grid;grid-template-columns:1.8fr 1fr;gap:20px;margin-top:21px}.panel{background:#f5f5f5;border-radius:5px;padding:18px 20px;height:244px}.panelhead{display:flex;justify-content:space-between;align-items:center}h2{font-size:14px;font-weight:600;letter-spacing:1px;margin:0 0 9px}.panel select{width:150px;height:29px;font-size:12px}svg{width:100%;height:178px;overflow:visible}#summary{line-height:1.85;font-size:13px}#summary strong{font-size:20px;font-weight:400}.tablehead{display:flex;justify-content:space-between;align-items:center;margin-top:21px;margin-bottom:8px}.tablehead span{font-size:11px}.tablewrap{height:192px;overflow:auto;border:1px solid #c3c8cf;border-radius:4px}table{border-collapse:collapse;width:100%;font-size:12px}th{position:sticky;top:0;background:#eef0f2;font-weight:500;text-align:right;padding:10px}td{padding:10px;border-top:1px solid #dce0e4;text-align:right}th:first-child,td:first-child{text-align:left;width:30%}th:nth-child(2),td:nth-child(2){text-align:left;width:17%}footer{margin-top:13px;padding-top:11px;border-top:1px solid #99a5b5;display:flex;justify-content:space-between;font-size:10px;color:#63738a}.tooltip{display:none;position:fixed;background:#102c50;color:white;border-radius:4px;padding:12px 16px;pointer-events:none;z-index:20;font-size:12px;line-height:1.8;box-shadow:0 3px 12px #0002}.empty{text-align:center;padding:30px}#notice{font-size:11px;color:#9b4a4a;min-height:16px;margin-top:4px}
 .dashboard{display:flex;flex-direction:column;overflow:hidden;padding:24px 48px}.dashboard>*{flex-shrink:0}h1{margin:17px 0 4px}.subtitle{margin-bottom:18px}.filters{padding:12px 16px}.context{margin:8px 0 10px;height:28px}.card{padding:13px 18px}.middle{display:block;margin-top:16px}.panel{height:212px;padding:13px 20px}svg{height:164px;display:block}.tablehead{margin:14px 0 7px}.tablewrap{height:auto;flex:1;min-height:0}footer{margin-top:10px;padding-top:8px;min-height:24px}table{table-layout:fixed}th:first-child,td:first-child{width:37%}th:nth-child(2),td:nth-child(2){width:21%;font-variant-numeric:tabular-nums}th:nth-child(n+3){width:14%}td{vertical-align:middle;overflow-wrap:anywhere}td small{display:block;margin-top:4px}.tooltip{background:#fff;color:#102c50;border:1px solid #a8afb8;min-width:275px}.tooltip .up{color:#19734d}.tooltip .down{color:#b13737}.point{cursor:pointer}.point:focus{outline:none}.point:focus circle{stroke:#6599bd;stroke-width:4}.combo{position:relative;min-width:0}.combo>select{display:none}.combo input{padding-right:32px}.combo .arrow{position:absolute;right:4px;top:3px;height:32px;border:0;background:transparent;padding:5px 8px}.combofield{position:relative}.choices{display:none;position:absolute;top:calc(100% + 4px);left:0;right:0;max-height:250px;overflow:auto;background:white;border:1px solid #aeb6c1;border-radius:3px;z-index:50;box-shadow:0 5px 15px #102c5018}.choices.open{display:block}.choices button{display:block;text-align:left;border:0;border-radius:0;width:100%;padding:10px 12px;background:white;font-size:12px}.choices button:hover,.choices button:focus,.choices button[aria-selected="true"]{background:#eaf0f5}.choices .noresults{padding:14px;color:#68788c}.panelhead h2 small{font-size:10px;font-weight:400;letter-spacing:0;margin-left:15px;color:#68788c}
-.dashboard{padding:20px 48px}h1{margin:12px 0 3px;font-size:25px}.subtitle{margin-bottom:14px}.filters{padding:10px 16px}.context{height:24px;margin:5px 0 7px}.card{padding:10px 18px}.card .label{margin-bottom:5px}.value{font-size:26px;line-height:30px;margin:4px 0 6px}.change{padding-top:8px;font-size:11px}.middle{margin-top:14px}.panel{height:184px}svg{height:139px}.tablehead{margin-top:12px}.tablehead h2{margin-bottom:0}footer{font-size:9px}.sorthead{cursor:pointer;user-select:none;white-space:nowrap}.sorthead:hover{background:#e1e8ef}.sorthead:focus-visible{outline:2px solid #49789d;outline-offset:-3px}.sorticon{font-size:12px;color:#78899d;margin-left:5px}.sorthead[aria-sort="ascending"] .sorticon,.sorthead[aria-sort="descending"] .sorticon{color:#102c50;font-weight:700}</style>
+.dashboard{padding:20px 48px}h1{margin:12px 0 3px;font-size:25px}.subtitle{margin-bottom:14px}.filters{padding:10px 16px}.context{height:24px;margin:5px 0 7px}.card{padding:10px 18px}.card .label{margin-bottom:5px}.value{font-size:26px;line-height:30px;margin:4px 0 6px}.change{padding-top:8px;font-size:11px}.middle{margin-top:14px}.panel{height:184px}svg{height:139px}.tablehead{margin-top:12px}.tablehead h2{margin-bottom:0}footer{font-size:9px}.sorthead{cursor:pointer;user-select:none;white-space:nowrap}.sorthead:hover{background:#e1e8ef}.sorthead:focus-visible{outline:2px solid #49789d;outline-offset:-3px}.sorticon{font-size:12px;color:#78899d;margin-left:5px}.sorthead[aria-sort="ascending"] .sorticon,.sorthead[aria-sort="descending"] .sorticon{color:#102c50;font-weight:700}
+/* V5: fluid desktop/tablet/mobile layout; compatible with Safari */
+html{width:100%;-webkit-text-size-adjust:100%}
+body{min-width:0;overflow-x:hidden;background:#e9ebee}
+.dashboard{position:relative;left:auto;top:auto;transform:none!important;width:min(100%,1600px);height:auto;min-height:100vh;margin:0 auto;padding:24px clamp(16px,3vw,48px);display:flex;flex-direction:column;overflow:visible}
+.dashboard>*{flex-shrink:0;min-width:0}
+header{gap:12px;flex-wrap:wrap}
+.filters{grid-template-columns:minmax(0,1.45fr) minmax(0,2fr) minmax(0,1.5fr) auto;align-items:end}
+.filters>*{min-width:0}
+.search input{min-width:0}
+.cards{grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.card{min-width:0}
+.value{font-size:clamp(18px,2.1vw,28px);overflow-wrap:anywhere}
+.middle{display:block}
+.panel{height:auto;min-height:205px}
+.panelhead{gap:12px;flex-wrap:wrap}
+#chart{width:100%;height:165px}
+.tablewrap{height:clamp(240px,37vh,440px);flex:none;overflow:auto;-webkit-overflow-scrolling:touch}
+table{min-width:850px}
+.sorthead{white-space:normal;line-height:1.3}
+footer{gap:12px;flex-wrap:wrap}
+@media(max-width:1000px){
+ .filters{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+ #reset{width:100%}
+ .cards{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .panel{min-height:210px}
+ .tablewrap{height:390px}
+}
+@media(max-width:600px){
+ .dashboard{padding:16px 12px;min-height:100dvh}
+ header{font-size:9px;letter-spacing:.5px}
+ h1{font-size:20px;letter-spacing:1.1px;margin:16px 0 6px}
+ .subtitle{font-size:9px;letter-spacing:.4px;margin-bottom:16px}
+ .filters{grid-template-columns:minmax(0,1fr);gap:10px;padding:12px}
+ .label{font-size:10px}
+ .context{height:auto;min-height:30px;align-items:flex-start;gap:5px;flex-direction:column;margin:12px 0}
+ #scope{max-width:100%;white-space:normal}
+ .cards{gap:9px}
+ .card{padding:11px 10px}
+ .value{font-size:21px;line-height:1.3}
+ .change{font-size:10px;line-height:1.4}
+ .middle{margin-top:12px}
+ .panel{padding:12px 9px;min-height:205px}
+ .panelhead h2{font-size:12px}
+ .panelhead h2 small{display:block;margin:4px 0 0;font-size:9px}
+ .panel select{width:135px;max-width:100%}
+ #chart{height:150px}
+ .tablehead{gap:10px}
+ .tablehead h2{font-size:12px}
+ .tablehead span{font-size:10px;text-align:right}
+ .tablewrap{height:380px}
+ table{min-width:800px}
+ footer{font-size:9px;line-height:1.6}
+ .tooltip{max-width:calc(100vw - 16px);min-width:0}
+}
+</style>
 <main class="dashboard"><header><span>MKT JEWELRY / BUSINESS INTELLIGENCE</span><span>SALES PERFORMANCE · LIVE GOOGLE SHEETS</span></header><h1>PRODUCT PERFORMANCE OVERVIEW</h1><div class="subtitle">MONTHLY MOVEMENT · PRODUCT INSIGHTS · VARIANT COMPARISON</div>
 <section class="filters"><div class="combo"><label class="label" for="monthtext">01 / SELECT MONTH</label><div class="combofield"><input id="monthtext" role="combobox" aria-label="Month" aria-expanded="false" aria-controls="monthchoices" autocomplete="off"><button class="arrow" id="montharrow" aria-label="แสดงเดือน" type="button">⌄</button></div><div id="monthchoices" class="choices" role="listbox"></div><select id="month" aria-hidden="true" tabindex="-1"></select></div><div class="combo"><label class="label" for="producttext">02 / PRODUCT NAME</label><div class="combofield"><input id="producttext" role="combobox" aria-label="Product name" aria-expanded="false" aria-controls="productchoices" autocomplete="off"><button class="arrow" id="productarrow" aria-label="แสดงสินค้า" type="button">⌄</button></div><div id="productchoices" class="choices" role="listbox"></div><select id="product" aria-hidden="true" tabindex="-1"></select></div><form id="searchform"><label class="label" for="idsearch">03 / PRODUCT ID</label><div class="search"><input id="idsearch" placeholder="กรอก Product ID" autocomplete="off"><button class="primary">ค้นหา</button></div></form><button id="reset">ล้างตัวกรอง</button></section><div id="notice" role="status"></div>
 <div class="context"><div id="scope"></div><div id="status"></div></div><section class="cards" id="cards"></section><section class="middle"><div class="panel"><div class="panelhead"><h2>MONTHLY TREND <small>ชี้เพื่อดูรายละเอียด · คลิกจุดเพื่อเลือกเดือน</small></h2><select id="metric" aria-label="Trend metric"><option value="gmv">GMV (THB)</option><option value="units">Units sold</option><option value="orders">SKU orders</option><option value="avg">Avg. of GMV/UNIT</option></select></div><svg id="chart" viewBox="0 0 850 178" aria-label="Monthly performance trend"></svg></div></section>
@@ -48,9 +103,9 @@ $('month').onchange=$('metric').onchange=render;
 $('product').onchange=()=>{searchID='';$('idsearch').value='';$('notice').textContent='';render()};
 $('searchform').onsubmit=e=>{e.preventDefault();const id=$('idsearch').value.trim();if(id&&!DATA.some(r=>r.id===id)){$('notice').textContent='ไม่พบ Product ID นี้ กรุณาตรวจสอบเลขให้ครบ — ยังคงแสดงตัวกรองเดิม';return}searchID=id;$('product').value='';$('notice').textContent='';render()};
 $('reset').onclick=()=>{searchID='';$('product').value='';$('idsearch').value='';$('month').value='';$('metric').value='gmv';tableSort={key:'gmv',direction:'desc'};$('notice').textContent='';render()};
-function resize(){const scale=Math.min(innerWidth/1600,innerHeight/900);document.querySelector('.dashboard').style.transform='translateX(-50%) scale('+scale+')'}onresize=resize;resize();
+// Responsive layout is handled by CSS; no fixed-size scaling or horizontal translation.
 // ใส่ Web App URL ที่ลงท้ายด้วย /exec หลัง Deploy Code.gs เวอร์ชัน JSONP
-const SALES_API_URL = 'PASTE_YOUR_APPS_SCRIPT_EXEC_URL_HERE';
+const SALES_API_URL = 'https://script.google.com/macros/s/AKfycbwZ7yQnLlF66tFjKRqE3w1uQVv-LmZDm1sMpGsloy2niroaMChAJDl269PhcIL7Jonu6Q/exec';
 function receiveSalesData(rows){
     DATA=(rows||[]).map(r=>({month:String(r.month||'').trim(),sku:String(r.skuId||''),id:String(r.productId||''),system:String(r.systemName||''),gmv:Number(r.gmv)||0,orders:Number(r.orders)||0,units:Number(r.units)||0,name:String(r.productName||'-'),variant:String(r.variant||'-')})).filter(r=>/^\d{1,2}\/\d{4}$/.test(r.month));
     if(!DATA.length){$('status').textContent='ไม่พบข้อมูลใน Sales_Data';return}
